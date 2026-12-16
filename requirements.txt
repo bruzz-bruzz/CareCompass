@@ -1,0 +1,10 @@
+streamlit
+pandas
+scikit-learn==1.9.1
+joblib
+shap
+weasyprint
+matplotlib
+numpy
+typing
+pytest
