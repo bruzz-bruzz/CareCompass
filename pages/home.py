@@ -88,7 +88,7 @@ st.write(
 CareCompass uses machine learning to identify students at risk of depression, health
 issues, or stress. Data obtained via surveys or questionnaires is input into the machine
 learning models to obtain risk predictions for the student. Counsellors and others can
-then provide earlier help and pay more attention to those in need � instead of allowing
+then provide earlier help and pay more attention to those in need instead of allowing
 matters to worsen or slip by unnoticed.
 """
 )
