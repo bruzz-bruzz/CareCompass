@@ -4,12 +4,34 @@
 
 A comprehensive tool designed to analyze and predict student well-being based on health, stress levels, and depression indicators using machine learning models.
 
+### Key Highlights
+*   ⚡ **Data-Driven**: Trained on multiple student well-being datasets.
+*   📊 **Actionable**: Generates custom PDF reports for users.
+*   🧠 **Transparent**: Uses SHAP for model interpretability, explaining model decisions.
+
+---
+
 ## Status Badges
 ![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.13-blue.svg?style=flat&logo=python)
 
-## Dashboards & Reports
+## Workflow Architecture
+```text
+Data Sources (CSV) -> trainAll.py -> Models (.pkl) -> streamlit_app.py -> User Dashboard/PDF
+```
+
+## Disclaimer
+> **Note:** CareCompass is for educational and illustrative purposes only. It is not a diagnostic tool and should not replace professional mental health advice.
+
+## Demonstration
+### App Run-through
+- [Watch on YouTube](https://youtu.be/Vo4VthQy5Kc?si=sfi0DVYcfjL2QttS)
+
+### Hackathon Demo
+- [Watch on YouTube](https://youtu.be/lJcFMofJ1Ug?si=wzlKTZL6Nb8FDT9w)
+
+### Dashboards & Reports
 - **Form Dashboard**: ![CareCompass Form Dashboard](readme/dashboard1.png)
 - **Result Dashboard**: ![CareCompass Result Dashboard](readme/dashboard2.png)
 - **Report PDF**: ![CareCompass Report PDF](readme/pdf.png)
@@ -19,12 +41,8 @@ More demonstration images are available [here](demo/README.md).
 ## Why we made CareCompass
 Student depression, health issues, and stress are major factors affecting many students worldwide. CareCompass aims to mitigate this widespread issue and increase awareness by using machine learning to identify students at risk of depression, health issues, or stress.
 
-## Demo Videos
-- [App Run-through](https://youtu.be/Vo4VthQy5Kc?si=sfi0DVYcfjL2QttS)
-- [Hackathon Demo Video](https://youtu.be/lJcFMofJ1Ug?si=wzlKTZL6Nb8FDT9w)
-
 ## Note
-This project was submitted to the FRONTIER//26 hackathon. The write-up for the project can be found [here](hackathon_materials/WRITE_UP.md).
+This project was submitted to the FRONTIER//26 hackathon. The write-up for the project can be found [here](hackathon_materials/WRITE_UP.md). The DevPost submission of CareCompass can be found [here](https://devpost.com/software/carecompass-7m4ulx).
 
 ## Features
 - **Health Analysis**: Predicts student health status.
@@ -38,6 +56,10 @@ This project was submitted to the FRONTIER//26 hackathon. The write-up for the p
 ![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Joblib](https://img.shields.io/badge/joblib-blue?style=flat&logo=python&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-purple?style=flat)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat&logo=matplotlib&logoColor=black)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![Imbalanced-Learn](https://img.shields.io/badge/Imbalanced--Learn-blue?style=flat&logo=python)
 
 ## Data Sources
 The models are trained on:
@@ -70,6 +92,29 @@ The models are trained on:
 | | ROC AUC OvR | 0.967 (+/- 0.024) |
 | | Neg Log Loss | -0.261 (+/- 0.069) |
 | | Avg Precision Score | 0.971 (+/- 0.018) |
+
+## Directory Overview
+This project is structured to separate data, modeling, and application logic.
+
+```text
+careCompass/
+├── .github/                # CI/CD and repository settings
+├── charts/                 # Visualizations generated for analysis
+├── demo/                   # Demonstration materials and media
+├── hackathon_materials/    # Project documentation and write-ups
+├── models/                 # Serialized machine learning models (.pkl files)
+├── pages/                  # Additional Streamlit pages for the app
+├── readme/                 # Images and assets for the README.md
+├── compare.py              # Script to compare model performance
+├── depression.py           # Logic for depression assessment model
+├── health.py               # Logic for health analysis model
+├── inspectData.py          # Utilities for dataset inspection
+├── requirements.txt        # Python project dependencies
+├── streamlit_app.py        # Main entry point for the Streamlit dashboard
+├── stress.py               # Logic for stress monitoring model
+├── trainAll.py             # Script to train and save all models
+└── utils.py                # Shared utility functions and helpers
+```
 
 ## How to Run
 1. Clone the repository.

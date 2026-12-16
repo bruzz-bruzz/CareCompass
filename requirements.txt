@@ -6,5 +6,5 @@ shap
 weasyprint
 matplotlib
 numpy
-typing
 pytest
+imbalanced-learn
