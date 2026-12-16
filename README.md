@@ -1,5 +1,7 @@
 # CareCompass
 
+![CareCompass Logo](assets/logo.png)
+
 [Live Demo](https://4rbgpmzor5fhteg5la9fdh.streamlit.app/classifier)
 
 A comprehensive tool designed to analyze and predict student well-being based on health, stress levels, and depression indicators using machine learning models.
